@@ -1,11 +1,40 @@
+# * text=auto eol=lf
+
+# *.blade.php diff=html
+# *.css diff=css
+# *.html diff=html
+# *.md diff=markdown
+# *.php diff=php
+
+# /.github export-ignore
+# CHANGELOG.md export-ignore
+# .styleci.yml export-ignore
+
+
+# Line Endings
 * text=auto eol=lf
 
-*.blade.php diff=html
+# Laravel - Main Language
+*.php diff=php linguist-detectable=true
+*.blade.php diff=html linguist-detectable=true
+
+# Frontend Assets
 *.css diff=css
 *.html diff=html
 *.md diff=markdown
-*.php diff=php
 
+# AdminLTE - Third Party Libraries
+/public/adminlte/** linguist-vendored
+/public/assets/vendor/** linguist-vendored
+
+# Other Third Party Libraries
+/vendor/** linguist-vendored
+/node_modules/** linguist-vendored
+
+# Generated Assets
+/public/build/** linguist-generated
+
+# Export Ignore
 /.github export-ignore
 CHANGELOG.md export-ignore
 .styleci.yml export-ignore
